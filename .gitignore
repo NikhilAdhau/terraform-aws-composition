@@ -1,0 +1,25 @@
+# Terraform downloaded modules and providers — never commit these
+.terraform/
+
+# Lock file should be committed (pins provider versions)
+!.terraform.lock.hcl
+
+# Local state — use remote backend in real projects
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive var files
+*.tfvars.json
+secrets.tfvars
+
+# Editor swap files
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/
